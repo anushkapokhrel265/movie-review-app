@@ -1,0 +1,49 @@
+body {
+  background: linear-gradient(to right, #141e30, #243b55);
+  min-height: 100vh;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+.main-card {
+  background: white;
+  border-radius: 20px;
+  padding: 30px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+}
+
+#mainTitle {
+  font-weight: bold;
+  color: #1a73e8;
+}
+
+.form-control,
+.form-select {
+  border-radius: 10px;
+  padding: 10px 14px;
+}
+
+.btn-primary {
+  border-radius: 10px;
+  padding: 10px 30px;
+  font-weight: bold;
+}
+
+/* edit mode: button turns yellow */
+.btn-primary.edit-mode {
+  background-color: #f0ad00;
+  border-color: #f0ad00;
+  color: #000;
+}
+
+.table {
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.btn-danger {
+  border-radius: 8px;
+}
+
+.btn-warning {
+  border-radius: 8px;
+}
